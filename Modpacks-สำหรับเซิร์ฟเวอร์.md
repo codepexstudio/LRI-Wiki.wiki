@@ -6,7 +6,10 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 * รูปแบบ Screenshot แบบให้จัดการได้งานและถ่ายด้วยความชัดสูงได้ด้วย F9
 ![](https://drive.google.com/uc?id=16JUWtQiHW9RJU0XMHVpCOfO5DuIKSIUn)
 * MiniHud บอกข้อมูลต่างๆสามารถเปิด/ปิดด้วยตัว H
-![](https://drive.google.com/uc?id=1Sfb1kTypwiE6amCqSeNzm8F2CixQiINp)
+![](https://drive.google.com/uc?id=1eTfwFw8LlrcDPG06jxhyMtCPflkeS4FU)
+* หน้า UI ใหม่และไหลลื่นขึ้นมากๆ
+![](https://drive.google.com/uc?id=1eTfwFw8LlrcDPG06jxhyMtCPflkeS4FU)
+
 
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
