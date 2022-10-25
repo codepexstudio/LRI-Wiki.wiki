@@ -39,6 +39,8 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 ![](https://i.tlauncher.org/images/636802492918868562-3.jpeg)
 * แสดง Shulker Box โดยไม่ต้องเปิด
 
+* Replay Mods
+
 
 ### ปุ่มต่อไปนี้สำหรับผู้เล่นขั้นสูงสร้างฟรามต่างๆ
 * Num 1 ตั้งค่า Minihud
