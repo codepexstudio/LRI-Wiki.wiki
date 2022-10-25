@@ -65,10 +65,10 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 
 ![](https://drive.google.com/uc?id=1BE8HrmdUoA2yJYg6HggiOU0kgWyEYRlW)
 ## ดาวน์โหลด
-* Full - https://drive.google.com/uc?id=19hW3N-xThh7drIeTlIO8GALvd80rOHyg
-* Full without replay https://drive.google.com/uc?id=1WCutsnit76A9mSF60IStvYQiEJutB_n8
-* **แนะนำให้ใช้** Enhanced without replay - https://drive.google.com/uc?id=1O_KiCMwfgRj2YYK9-6CEl7_o8iglbGo4 
-* Lite without replay - https://drive.google.com/uc?id=17cw1sIYgN2iMYnnYuCV-mjHepVRDuZeV
+* Full - https://drive.google.com/file/d/19hW3N-xThh7drIeTlIO8GALvd80rOHyg/view?usp=sharing
+* Full without replay https://drive.google.com/file/d/1WCutsnit76A9mSF60IStvYQiEJutB_n8/view?usp=sharing
+* **แนะนำให้ใช้** Enhanced without replay - https://drive.google.com/file/d/1O_KiCMwfgRj2YYK9-6CEl7_o8iglbGo4/view?usp=sharing
+* Lite without replay - https://drive.google.com/file/d/17cw1sIYgN2iMYnnYuCV-mjHepVRDuZeV/view?usp=sharing
 
 ## Mods ที่เซิร์ฟเวอร์รองรับ
 * **ClientStorage** https://github.com/samolego/ClientStorage/releases
