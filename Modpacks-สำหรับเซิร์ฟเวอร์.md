@@ -1,5 +1,9 @@
 Modpacks ที่จะเพิ่มประสบการ์ณในเล่นเซิร์ฟเวอร์
 
+## Feature
+เล่นโลก Singleplayer กับเพื่อนโดยไม่ต้องเช่าเซิร์ฟเวอร์
+![](https://drive.google.com/uc?id=1lTnEJQOnf571Ve3YskXkh5pOpbvyN2OY)
+
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
 * เลือกติดตั้ง Minecraft 
