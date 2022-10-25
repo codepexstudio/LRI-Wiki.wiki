@@ -15,10 +15,41 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 * Tab Inventory เข้าถึงอปุการ์ณหรือเครื่องต่างๆทั้งหมดในที่เดียวในระยะที่มองเห็น
 ![](https://drive.google.com/uc?id=1p8WcVd23LtgfW7NkAm3eBF1bJYDHBcda)
 * สกิล 3 มิติ
+
 ![](https://drive.google.com/uc?id=1y70IeBMnQnxlPzW6IDqnTe0Bjj5Hamnb)
-* Freecam มุมกล้องอิสระ
+* Freecam มุมกล้องอิสระ ปุ่ม Z
 * สกิลในแชท
+
 ![](https://drive.google.com/uc?id=1JPF2W5ntND6XQwDthFlh1RJrvo_AOhfM)
+* Shader
+![](https://media.essential.gg/edcdfb91-1a88-44fc-9357-6299703f8b00)
+
+* แสดงในจุดที่ Monstor สามารถเกิดได้
+![](https://drive.google.com/uc?id=1lm1zuSqW_kYo3GT8gmepGLINLGXtsUnj)
+* สลับช่อง Hotbar สำหรับสายสร้างเลย
+* ปรับแสดง Gamma ได้ 
+* ไม่ต้องจำปุ่มให้สับสนทุกอยากรวมอยู่ในที่เดียว ในปุ่ม R และ G
+![](https://drive.google.com/uc?id=1095nUpB2JzKDPgMpim1qA8hwFaEdIfOS)
+* สถานะในดิสคอส
+
+![](https://drive.google.com/uc?id=1uCvFFLHg1QlxvNjH1x16n9kBRmIByXbN)
+* Litematica ช่วยแสดง Blueprint ในการสร้างสายสร้างชอบ ปุ่ม X
+
+![](https://i.tlauncher.org/images/636802492918868562-3.jpeg)
+* แสดง Shulker Box โดยไม่ต้องเปิด
+
+
+### ปุ่มต่อไปนี้สำหรับผู้เล่นขั้นสูงสร้างฟรามต่างๆ
+* Num 1 ตั้งค่า Minihud
+* Num 2 เปิดดูการตั้งค่าระยะแบบ 3D
+* Num 3 เปิดดูการระยะแบบ 3D
+* Num 4 ขอบ Biome ต่างๆ
+* Num 5 แสดง ระยะที่ Tick โหลด และไม่โหลด
+* Num 6 แสดงระดับน้ำ
+* Num 7 แสดงระยะ Beacon
+* Num 8 แสดงระยะ Conduit
+* Num 9 แสดงเขต Chunk
+ 
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
 * เลือกติดตั้ง Minecraft 
