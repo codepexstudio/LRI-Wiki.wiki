@@ -11,6 +11,7 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 ![](https://drive.google.com/uc?id=1joRz4GyTnzSwgom4_8FmZV5LbLmIH0wS)
 * MouseTweak กด Shift ลากเก็บของได้ในที่เดียว
 * Voicechat ระบบพูดคุยในเกม
+![](https://drive.google.com/uc?id=1DY2IP4KoiaM93ULdNmFrvgMsJTeKj48R)
 * เปลี่ยนแปลงระบบเสียงให้น่าเล่นมากขึ้นเพิ่มประสบการ์ณ
 * Tab Inventory เข้าถึงอปุการ์ณหรือเครื่องต่างๆทั้งหมดในที่เดียวในระยะที่มองเห็น
 ![](https://drive.google.com/uc?id=1p8WcVd23LtgfW7NkAm3eBF1bJYDHBcda)
