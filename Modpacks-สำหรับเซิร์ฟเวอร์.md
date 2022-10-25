@@ -16,3 +16,11 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 * Full without replay https://drive.google.com/uc?id=1WCutsnit76A9mSF60IStvYQiEJutB_n8
 * Enhanced without replay - https://drive.google.com/uc?id=1O_KiCMwfgRj2YYK9-6CEl7_o8iglbGo4
 * Lite without replay - https://drive.google.com/uc?id=17cw1sIYgN2iMYnnYuCV-mjHepVRDuZeV
+
+## Mods ที่เซิร์ฟเวอร์รองรับ
+* **ClientStorage** https://github.com/samolego/ClientStorage/releases
+* **Xaero's Minimap** https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/
+* **Xaero's World Map** https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map
+* **JourneyMap** https://www.curseforge.com/minecraft/mc-mods/journeymap
+* **VoxelMap** https://www.curseforge.com/minecraft/mc-mods/voxelmap
+* **Voicechat** https://modrepo.de/minecraft/voicechat/overview
