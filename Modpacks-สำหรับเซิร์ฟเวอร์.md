@@ -1,8 +1,12 @@
 Modpacks ที่จะเพิ่มประสบการ์ณในเล่นเซิร์ฟเวอร์
 
 ## Feature
-เล่นโลก Singleplayer กับเพื่อนโดยไม่ต้องเช่าเซิร์ฟเวอร์
+* เล่นโลก Singleplayer กับเพื่อนโดยไม่ต้องเช่าเซิร์ฟเวอร์
 ![](https://drive.google.com/uc?id=1lTnEJQOnf571Ve3YskXkh5pOpbvyN2OY)
+* รูปแบบ Screenshot แบบให้จัดการได้งานและถ่ายด้วยความชัดสูงได้ด้วย F9
+![](https://drive.google.com/uc?id=16JUWtQiHW9RJU0XMHVpCOfO5DuIKSIUn)
+* MiniHud บอกข้อมูลต่างๆสามารถเปิด/ปิดด้วยตัว H
+![](https://drive.google.com/uc?id=1Sfb1kTypwiE6amCqSeNzm8F2CixQiINp)
 
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
