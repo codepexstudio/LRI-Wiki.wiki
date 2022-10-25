@@ -8,9 +8,17 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 * MiniHud บอกข้อมูลต่างๆสามารถเปิด/ปิดด้วยตัว H
 ![](https://drive.google.com/uc?id=1eTfwFw8LlrcDPG06jxhyMtCPflkeS4FU)
 * หน้า UI ใหม่และไหลลื่นขึ้นมากๆ
-![](https://drive.google.com/uc?id=1eTfwFw8LlrcDPG06jxhyMtCPflkeS4FU)
-
-
+![](https://drive.google.com/uc?id=1joRz4GyTnzSwgom4_8FmZV5LbLmIH0wS)
+* MouseTweak กด Shift ลากเก็บของได้ในที่เดียว
+* Voicechat ระบบพูดคุยในเกม
+* เปลี่ยนแปลงระบบเสียงให้น่าเล่นมากขึ้นเพิ่มประสบการ์ณ
+* Tab Inventory เข้าถึงอปุการ์ณหรือเครื่องต่างๆทั้งหมดในที่เดียวในระยะที่มองเห็น
+![](https://drive.google.com/uc?id=1p8WcVd23LtgfW7NkAm3eBF1bJYDHBcda)
+* สกิล 3 มิติ
+![](https://drive.google.com/uc?id=1y70IeBMnQnxlPzW6IDqnTe0Bjj5Hamnb)
+* Freecam มุมกล้องอิสระ
+* สกิลในแชท
+![](https://drive.google.com/uc?id=1JPF2W5ntND6XQwDthFlh1RJrvo_AOhfM)
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
 * เลือกติดตั้ง Minecraft 
