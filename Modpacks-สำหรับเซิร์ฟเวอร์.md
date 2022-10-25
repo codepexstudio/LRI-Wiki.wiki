@@ -28,7 +28,7 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 ![](https://drive.google.com/uc?id=1lm1zuSqW_kYo3GT8gmepGLINLGXtsUnj)
 * สลับช่อง Hotbar สำหรับสายสร้างเลย
 * ปรับแสดง Gamma ได้ 
-* ไม่ต้องจำปุ่มให้สับสนทุกอยากรวมอยู่ในที่เดียว ในปุ่ม R และ G
+* ไม่ต้องจำปุ่มให้สับสนทุกอย่างรวมอยู่ในที่เดียว ในปุ่ม R และ G
 ![](https://drive.google.com/uc?id=1095nUpB2JzKDPgMpim1qA8hwFaEdIfOS)
 * สถานะในดิสคอส
 
