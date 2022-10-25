@@ -3,10 +3,13 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 ## วิธีติดตั้ง
 * ดาวน์โหลด [Curseforge](https://download.curseforge.com/) จากเว็ปแล้วทำการติดตั้งให้เรียบร้อยและเข้า Curseforge 
 * เลือกติดตั้ง Minecraft 
+
 ![](https://drive.google.com/uc?id=1RbOoOm2Wv14c7_fPrVaODp4yCxdbo8UJ)
 * กด Create Custom Profile 
+
 ![](https://drive.google.com/uc?id=145rR0QkizkTSnwFwLEqGXTAEw6og86tU)
 * จากนั้นกด **import** 
+
 ![](https://drive.google.com/uc?id=1BE8HrmdUoA2yJYg6HggiOU0kgWyEYRlW)
 ## ดาวน์โหลด
 * Full - https://drive.google.com/uc?id=19hW3N-xThh7drIeTlIO8GALvd80rOHyg
