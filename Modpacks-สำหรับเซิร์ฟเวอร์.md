@@ -16,7 +16,7 @@ Modpacks ที่จะเพิ่มประสบการ์ณในเ�
 
 ![](https://drive.google.com/uc?id=1vzTrWmXrWdjpNXaCn8zTXo0NsXVu9Ze6)
 
-และอื่นๆมากมายเราก็ขกเขียนละ
+แปลภาษาไทยทุกมอดตอนนี้ 60% แล้ว และอื่นๆมากมายเราก็ขกเขียนละ
 ## Keybind 
 ![](https://drive.google.com/uc?id=1N5B3w_APTrxDDXT0ncJ9ST6I5Ji5y2HF)
 
