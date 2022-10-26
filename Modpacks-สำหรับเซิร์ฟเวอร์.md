@@ -1,5 +1,23 @@
 Modpacks ที่จะเพิ่มประสบการ์ณในเล่นเซิร์ฟเวอร์ จะใช้หรือไม่ก็ได้
-## Keybind
+## Feature
+
+* Voicechat พูดคุยในเกม
+
+![](https://drive.google.com/uc?id=1QZ5ZfGnG-2wYkziIXReyS8bptYjxCHbT)
+* MiniHud เมนูขนาดเล็กที่บอกข้อมูล Debug ได้อย่างสบาย
+
+![](https://drive.google.com/uc?id=1yWAw9iMH4vCGdFVm_6yRwbefRm9iEfjm)
+* หน้า UI ใหม่ในแบบ Dark Mode และ ลื่นไหลขึ้น
+
+![](https://drive.google.com/uc?id=1vsAP1WsvzlGvoXuBoIFtQzIik5mWQdS5)
+* Essential ที่สามารถทำให้ Host โลก Singleplayer เล่นกับเพื่อนๆได้ฟรี และ แต่ง Avatar มอดนี้มีผู้ใช้มากกว่า 1 ล้าน+
+![](https://drive.google.com/uc?id=1YcMX-qx2xlOf4ZBg4BllVl932bUAYXIN)
+* สถานะในดิสคอส
+
+![](https://drive.google.com/uc?id=1vzTrWmXrWdjpNXaCn8zTXo0NsXVu9Ze6)
+
+และอื่นๆมากมายเราก็ขกเขียนละ
+## Keybind 
 ![](https://drive.google.com/uc?id=1N5B3w_APTrxDDXT0ncJ9ST6I5Ji5y2HF)
 
 ## วิธีติดตั้ง
